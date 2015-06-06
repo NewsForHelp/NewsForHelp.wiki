@@ -1,1 +1,1 @@
-Welcome to the NewsForHelp wiki!
+チームお手伝い速報の wiki ページです。
